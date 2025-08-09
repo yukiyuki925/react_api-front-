@@ -41,18 +41,21 @@ export default function HomePage() {
               key={task.id}
               className="flex flex-col items-start gap-4 p-4 border rounded-lg shadow hover:shadow-lg transition"
             >
-              <span className="text-sm text-gray-400">
-                投稿日: 2021年7月19日
-              </span>
+              <div className="flex items-center gap-4">
+                <span className="text-sm text-gray-400">作成日</span>
+                <span className="text-sm text-gray-400">{task.created_at}</span>
+              </div>
 
-              <h2 className="text-lg font-bold text-gray-800">
-                <a
-                  href="#"
+              <h3 className="text-lg font-bold text-gray-800">
+                <Link
+                  to={`/tasks/${task.id}`}
                   className="transition duration-100 hover:text-indigo-500 active:text-indigo-600"
                 >
                   {task.title}
-                </a>
-              </h2>
+                </Link>
+              </h3>
+
+              <p>{task.description}</p>
             </div>
           ))}
         </div>

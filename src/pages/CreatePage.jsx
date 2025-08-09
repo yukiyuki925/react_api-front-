@@ -32,8 +32,7 @@ const CreatePage = () => {
             </label>
             <input
               ref={titleRef}
-              id="example1"
-              className="block w-full rounded-md border border-black shadow-sm focus:border-blue-400 focus:ring focus:ring-blue-200 focus:ring-opacity-50 disabled:cursor-not-allowed disabled:bg-gray-50 disabled:text-gray-500 py-1"
+              className="block w-full rounded-md border border-black shadow-sm focus:border-blue-400 focus:ring focus:ring-blue-200 focus:ring-opacity-50 disabled:cursor-not-allowed disabled:bg-gray-50 disabled:text-gray-500 py-1 px-1"
             />
           </div>
           <div>
@@ -42,8 +41,7 @@ const CreatePage = () => {
             </label>
             <input
               ref={descriptionRef}
-              id="example2"
-              className="block w-full rounded-md border border-black shadow-sm focus:border-blue-400 focus:ring focus:ring-blue-200 focus:ring-opacity-50 disabled:cursor-not-allowed disabled:bg-gray-50 disabled:text-gray-500 py-1"
+              className="block w-full rounded-md border border-black shadow-sm focus:border-blue-400 focus:ring focus:ring-blue-200 focus:ring-opacity-50 disabled:cursor-not-allowed disabled:bg-gray-50 disabled:text-gray-500 py-1 px-1"
             />
           </div>
           <button className="rounded-lg border border-blue-500 bg-blue-500 px-5 py-2.5 text-center text-sm font-medium text-white shadow-sm transition-all hover:border-blue-700 hover:bg-blue-700 focus:ring focus:ring-blue-200 disabled:cursor-not-allowed disabled:border-blue-300 disabled:bg-blue-300">
